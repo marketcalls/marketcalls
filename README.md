@@ -21,13 +21,13 @@ Building open source trading infrastructure and GenAI applications for traders.
 
 [![Stars](https://img.shields.io/github/stars/marketcalls/openalgo?style=flat-square&label=stars)](https://github.com/marketcalls/openalgo/stargazers)
 [![Forks](https://img.shields.io/github/forks/marketcalls/openalgo?style=flat-square&label=forks)](https://github.com/marketcalls/openalgo/network/members)
-[![Release](https://img.shields.io/github/v/release/marketcalls/openalgo?style=flat-square&label=release)](https://github.com/marketcalls/openalgo/releases)
+[![Release](https://img.shields.io/github/v/release/marketcalls/openalgo?style=flat-square&label=release&display_name=release)](https://github.com/marketcalls/openalgo/releases)
 [![License](https://img.shields.io/badge/license-AGPL--3.0-blue?style=flat-square)](https://github.com/marketcalls/openalgo/blob/main/License.md)
 [![Downloads](https://img.shields.io/badge/downloads-630k%2B-brightgreen?style=flat-square)](https://openalgo.in)
 
 **[OpenAlgo](https://github.com/marketcalls/openalgo)** is a free, open source, self-hosted trading terminal. You own everything: the code, your strategies, your data and the server it runs on. Nothing is collected.
 
-| | |
+| Feature | What you get |
 | --- | --- |
 | **40 brokers, one API** | Trade from TradingView, Amibroker, ChartInk, GoCharting, MetaTrader, NinjaTrader, Excel, Google Sheets, Python or MCP |
 | **Charting** | 100+ indicators on real market data, orders placed straight from the chart |
