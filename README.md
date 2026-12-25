@@ -35,7 +35,7 @@ Building open source trading infrastructure and GenAI applications for traders.
 | **Options analytics** | 18 tools: option chain, Greeks, OI tracker, max pain, vol surface, GEX, IV smile and more |
 | **Scalping terminal** | Keyboard driven, with stop, target and trailing run on the server |
 | **Sandbox mode** | Test any strategy on live data with 1 crore of sandbox capital |
-| **AI trading agent** | Chat and voice, works with Claude Code, Codex, OpenCode, Antigravity and Grok Build; every order waits for your approval |
+| **AI trading agent** | Chat and voice, works with Claude Code, Codex, OpenCode and Antigravity. You set the rules. The agents do the work. |
 | **Historify** | Your own market data store, with CSV and Parquet export |
 
 Runs on Windows, macOS, Ubuntu and servers. Install in one line from [openalgo.in](https://openalgo.in).
