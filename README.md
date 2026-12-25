@@ -93,9 +93,8 @@ Runs on Windows, macOS, Ubuntu and servers. Install in one line from [openalgo.i
 
 | Project | What it is |
 | --- | --- |
-| [openbull](https://github.com/marketcalls/openbull) | Self-hostable options trading platform |
-| [Algomirror](https://github.com/marketcalls/Algomirror) | Multi-account OpenAlgo orchestrator |
-| [openalgo-mobile](https://github.com/marketcalls/openalgo-mobile) | Mobile trading terminal |
+| [openalgo-mobile](https://github.com/marketcalls/openalgo-mobile) | OpenAlgo Mobile: the trading terminal on your phone |
+| [openalgo-tv](https://github.com/marketcalls/openalgo-tv) | OpenAlgo TV: a charting-only Android TV app with device sign-in |
 | [fastscalper-tauri](https://github.com/marketcalls/fastscalper-tauri) | High-performance scalping app (Rust, Tauri) |
 | [OpenAlgo-Excel](https://github.com/marketcalls/OpenAlgo-Excel) | Trade from Excel |
 | [OpenAlgoPlugin](https://github.com/marketcalls/OpenAlgoPlugin) | Amibroker plugin |
